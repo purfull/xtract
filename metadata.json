@@ -1,0 +1,6 @@
+{
+  "name": "Structa — Structured Extraction API",
+  "description": "Turn any invoice, receipt, contract, PDF, image, or email into clean, validated JSON with a single API call or natural-language prompt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
